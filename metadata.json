@@ -1,0 +1,6 @@
+{
+  "name": "Zushiki",
+  "description": "Offline Android icon pack studio with local color detection, OKLab palettes, 1+JFA SDF borders, sandboxed pixel rules, AGSL shaders, and launcher exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

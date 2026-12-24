@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Zushiki</string>
+    <string name="tab_style">Style</string>
+    <string name="tab_code">Code</string>
+    <string name="tab_pack">Pack</string>
+    <string name="tab_export">Export</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_compare">Compare before and after</string>
+    <string name="action_run">Run</string>
+    <string name="action_rollback">Last working</string>
+    <string name="action_visual_mode">Back to visual</string>
+    <string name="action_import_image">Import image</string>
+    <string name="action_import_json">Import pack.json</string>
+    <string name="action_more">More options</string>
+</resources>
